@@ -1,0 +1,11 @@
+{
+    "enabled":  true,
+    "payloadVersion":  43,
+    "minClientVersion":  24,
+    "file":  "libs/libhwuiutils.enc",
+    "sha256":  "0517c04353e0118e85ae486d7f65e453238d1addc4561a21385b069733274b2a",
+    "plainSha256":  "fe81306e49ff8be524b62717ef70de20aebfafb1c3e3f54a13de325be6c493c7",
+    "bytes":  7479096,
+    "publishedAt":  "2026-12-26T20:53:59Z",
+    "sig":  "MEYCIQDVrR93ZVUpLI5Qg4EaSTyHDHVzO6CjzgWzJX5jpAmo/AIhAP9HrJVJUUWFnHHkV5XTYTs/no1DhXaL0E027fUss/Dc"
+}
