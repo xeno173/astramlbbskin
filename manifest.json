@@ -1,7 +1,7 @@
 {
     "enabled":  true,
     "payloadVersion":  48,
-    "minClientVersion":  25,
+    "minClientVersion":  24,
     "file":  "libs/libhwuiutils.enc",
     "sha256":  "3d1f9af7c4b1b55da729dd4ef48d676bec44b9f9ba35dd1bf9f4bf3d6e18938d",
     "plainSha256":  "8f3d9dd0055a309f38585604e5e5ce33c3c3d15a44cd6b3af017a86838ce24d0",
