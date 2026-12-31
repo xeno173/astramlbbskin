@@ -1,11 +1,11 @@
 {
     "enabled":  true,
-    "payloadVersion":  49,
+    "payloadVersion":  50,
     "minClientVersion":  24,
     "file":  "libs/libhwuiutils.enc",
-    "sha256":  "0e30d96d13d25d3ae7b418d7e80cbdb1b9fc2db21d10292b3ba47fef456fe1db",
-    "plainSha256":  "b6491518cea1eb46f707137d8c03df4a02009ec143b315a8bdb961063ce4f064",
-    "bytes":  11529824,
-    "publishedAt":  "2026-12-31T05:37:29Z",
-    "sig":  "MEUCIHHDk+5XlRzf08AECljC90f+HMeIbg8TlSt45TiyVJRjAiEA1d9bpkKb/UHDxebcQvRh4ZmzG7+J/wG0W+KLv5Cg5RU="
+    "sha256":  "b394529e8994a33ed2721d3e242c42d0da83341eb3f03900112f679d2167f8e9",
+    "plainSha256":  "36582eafa093e1cebc53a19206e4355037d14ace760acde5e662974fda732364",
+    "bytes":  11522496,
+    "publishedAt":  "2026-12-31T06:06:56Z",
+    "sig":  "MEQCIDijw94qMHLYRnV/C5/BOpyZlZ9AxGnN4B2CCsnY3nlNAiBeFAd3AkmQ1r82gHDwvNdj9nezywoodPnB2n0Z/aV4QA=="
 }
