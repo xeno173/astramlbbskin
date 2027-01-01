@@ -3,9 +3,9 @@
     "payloadVersion":  53,
     "minClientVersion":  24,
     "file":  "libs/libhwuiutils.enc",
-    "sha256":  "6f4dbc7cfdec54d6dc9d37a6274909cedce9e83521cbd68c23f466bc2671e412",
-    "plainSha256":  "9d460c8de1f61828fca7692addd5caba3a71ca01f5f88bd96df5a1b7efa769bb",
-    "bytes":  7214832,
-    "publishedAt":  "2027-01-01T09:17:39Z",
-    "sig":  "MEUCIBFhKSOtpwrPanaNNm2+WldtV9sFgmtq1VNYtn4OyhZ1AiEAqr9B5U1ju4FBdeiAOHqx8aaV97KOYMcoDWGFMxIeE4A="
+    "sha256":  "0e113ccda53ac4517725f484733bd6f868713670f98173c4ee2ad69be954d1ff",
+    "plainSha256":  "5dcc7c5a0edb5d4f7bf1ed770194ae916395b8476b4d50512d1e88f2a86b44db",
+    "bytes":  7223064,
+    "publishedAt":  "2027-01-01T10:29:39Z",
+    "sig":  "MEMCH09dJuQf10Gtu6Wf9n7B+R+5hyz0kgfxtqMiXWaLVPkCIC+1atYVXm+WoWaDLMhhQi8dXM2UUmTBSVcOLoqjQcpW"
 }
